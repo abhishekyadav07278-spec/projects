@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body{
+   background-image: url("images.jpg");
+   background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+form{
+    height: 500px;
+    width: 350px;
+    margin-top: 140px;
+    background-color: aliceblue;
+      display: flex;
+      gap: 30px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 15px;
+
+    box-shadow: -2px 5px 5px 2px rgba(0, 0, 0, 0.918);
+
+}
+.frem{
+    margin-top:10px;
+    color: forestgreen;
+}
+.input-sec{
+    max-height: 200px;
+     display: flex;
+   gap: 20px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+.inputs{
+    height: 35px;
+width: 300px;
+
+
+}
+input{
+    padding: 10px 10px 10px 10px;
+    border-radius: 10px;
+    border: none;
+    height: 20px;
+    width: 250px;
+}
+.user-disable{
+   
+    max-height: 100px;
+    transform: translate(0px ,-100px);
+     transition: all 0.5s;
+}
+p{
+    margin-right: 70px;
+    font-size: 14px;
+    text-align: left;
+}
+a{
+    text-decoration: none;
+}
+.btns{
+     display: flex;
+    align-items: center;
+    gap: 40px;
+    justify-content: center;
+}
+button{
+    height: 40px;
+    width: 130px;
+ border-radius: 99px;
+ border: none;
+    background-color: forestgreen;
+    transition: all 0.5s;
+}
+.underline{
+    
+    height: 5px;
+    width: 30px;
+    background-color: forestgreen;
+    border-radius: 2px;
+    margin-left:30px ;
+    transition: all 0.5s;
+}
+
+.disable{
+   background-color: #eaeaea;
+   color: #555;
+}

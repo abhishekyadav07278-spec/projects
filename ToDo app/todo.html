@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo app</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <div class="nav">
+<div class="logo">
+    <i class="fa-solid fa-leaf"></i>
+    <span>ToDo Flow</span>
+</div>
+<div class="user">
+    <i class="fa-regular fa-bell"></i>
+<i class="fa-solid fa-circle-user"></i>
+</div>
+    </div>
+
+
+<main>
+    <div class="menubar">
+<div class="menu-panel1"><i class="fa-solid fa-envelope-open-text"></i> INBOX</div>
+<div class="menu-panel1"><i class="fa-solid fa-calendar-days"></i> Today</div>
+<div class="menu-panel1"><i class="fa-regular fa-calendar-plus"></i> Upcoming</div>
+<div class="menu-panel1"><i class="fa-regular fa-calendar-check"></i> Completed</div>
+<hr>
+ <h3>Projects</h3>
+<div class="menu-panel2"><i class="fa-brands fa-jira"></i> Priject 1</div>
+<div class="menu-panel2"> <i class="fa-brands fa-jira"></i> Project 2</div>
+<div class="menu-panel2"><i class="fa-brands fa-jira"></i> Project 3</div>
+<hr>
+<h3>Tags</h3>
+<div class="tags"><i class="fa-solid fa-briefcase"></i> Work</div>
+<div class="tags"> <i class="fa-solid fa-clipboard-user"></i>personal</div>
+    </div>
+
+    <!--   list section  -->
+
+    <div class="list-section">
+        <h1>MY Daily Tasks... </h1>
+        <div class="list">
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search tasks...">
+                
+            </div>
+            <hr>
+            <!-- list items -->
+            <div class="list-item">
+                <div class="list-items">
+                <input type="checkbox">
+                <span>Start a load of laundry</span><div class="delete"><i class="fa-regular fa-trash-can"></i></div>
+            </div> <hr>
+            <div class="list-items">
+                <input type="checkbox">
+                <span>Toss out unmatched socks</span><div class="delete"><i class="fa-regular fa-trash-can"></i></div>
+            </div><hr>
+            <div class="list-items">
+                <input type="checkbox">
+                <span> Delete 100 emails</span><div class="delete"><i class="fa-regular fa-trash-can"></i></div>
+            </div><hr>
+            <div class="list-items">
+                <input type="checkbox">
+                <span> Strip and remake a bed</span><div class="delete"><i class="fa-regular fa-trash-can"></i></div>
+            </div><hr>
+       
+        </div>
+    </div>
+            </div>
+    <div class="status">
+        <div class="show-progress">
+             <h3>Today Progress</h3>
+            <div class="progress">
+                <p>4 of 5 <br>completed</p>
+            </div>
+        </div>
+        <!-- New task section -->
+        <div class="add-task">
+            <h3>Enter new task here</h3>
+            <input type="text" id="textaria" placeholder="Enter new task ..."></input>
+            <button class="addtask" >+ ADD Task</button>
+        </div>
+    </div>
+</main>
+<script src="todo.js"></script>
+</body>
+</html>

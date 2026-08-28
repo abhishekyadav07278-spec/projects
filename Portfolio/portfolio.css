@@ -1,0 +1,560 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    color: white;
+    background-color: #050816;
+
+  
+}
+.navbar{
+    height: 60px;
+    background-color: #0f172a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.name{
+    display: flex;
+    align-items: center;
+}
+.logo{
+    height: 55px;
+    width: 70px;
+    border-radius: 55%;
+    background-image: url("logo.jpeg");
+    background-size: cover;
+   
+}
+.nav_option{
+cursor: pointer;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+.nav_option span{
+    height: 40px;
+    
+}
+.option:hover{
+     background: linear-gradient(135deg, #7c5cff , #29ccfa);
+    
+}
+
+/* .bgcolor{
+    background: linear-gradient(135deg, #7c5cff , #29ccfa);
+    
+} */
+.option{
+    text-align: center;
+ width: 120px;
+    border-radius:99px ;
+    height: 30px;  
+    font-size: 20px; 
+    font-weight: 400px;
+     display: flex;
+ gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.CV{
+    height: 99.5%;
+    width: 100%;
+    z-index: 99;
+    position: fixed;
+    margin-bottom: 100px;
+    overflow: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("CV.jpeg");
+    background-size: cover;
+    object-fit: cover;
+}
+.close{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+     top: 10px;
+    right: 0;
+
+}
+.hidden{
+display: none;
+}
+.flase{
+    box-shadow: 
+    0px 0px 10px #7c5cff,
+    0px 0px 20px #29ccfa,
+    0px 0px 30px #2930fa;
+}
+button{
+margin-right:15px ;
+    width: 150px;
+    color: white;
+    height: 35px;
+    border: none;
+    border-radius: 99px;
+    background: linear-gradient(135deg, #7c5cff , #29ccfa);
+       
+}
+button:hover{
+        box-shadow: 
+    0px 0px 5px #7c5cff,
+    0px 0px 10px #29ccfa,
+    0px 0px 20px #2930fa;
+}
+.hero_section{
+    height: 550px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.content{
+    margin-top:70px ;
+    margin-left: 80px;
+    width: 300px;
+
+}
+.content h1{
+    font-size: 5rem;
+}
+.hii{
+background: linear-gradient(135deg, #7c5cff , #29ccfa);
+background-clip: text;
+color: transparent;
+text-shadow: none;
+font-size: 24px;
+}
+
+.srname{
+    font-size: 70px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #7c5cff , #29ccfa);
+     background-clip: text;
+color: transparent;
+text-shadow: none;
+}
+.frontdev{
+   
+     background: linear-gradient(135deg, #7c5cff , #29ccfa);
+     background-clip: text;
+color: transparent;
+text-shadow: none;
+font-size: 20px;
+}
+.btn{
+    margin-top: 20px;
+    height: 45px;
+    display: flex;
+}
+.hire{
+    width: 130px;
+    color: white;
+    height: 45px;
+    border-radius: 99px;
+    background: linear-gradient(135deg, #7c5cff , #29ccfa);
+    
+}
+.view{
+   display: inline;
+    width: 130px;
+    color: white;
+    height: 45px;
+    border: 1px solid #7557ee;
+    border-radius: 99px;
+    background:transparent ;
+    
+}
+.view:hover{
+     background: linear-gradient(135deg, #7c5cff , #29ccfa);
+}
+.linkedin{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 270px;
+    height: 40px;
+    margin-top: 20px;
+    
+}
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    
+    border: 2px solid rgb(35, 34, 34);
+    border-radius: 50%;
+}
+.item a{
+    color: white;
+}
+.hero_image{
+    height: 530px;
+    width: 500px;
+    margin-top: 20px;
+    margin-right: 250px;
+    border: none;
+   background-image: url('hero\ image.jpeg');
+   background-size: cover;
+}
+.about_section{
+    height: 330px;
+    margin-left: 40px;
+    z-index: 88;
+    position: relative;
+    margin-right: 40px;
+    border: 2px solid #20263a;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.about-content{
+    width: 500px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.about{
+background: linear-gradient(135deg, #7c5cff , #29ccfa);
+background-clip: text;
+color: transparent;
+text-shadow: none;
+font-size: 18px;
+}
+.about_section p{
+    line-height: 1.5;
+}
+.about_2nd{
+    width: 650px;
+}
+.upper{
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.about_item{
+    height: 150px;
+    width: 150px;
+text-align: center;
+background-color: #111827;
+border-radius: 15px;
+border: 1px solid #20263a;
+}
+.about_item i{
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background: linear-gradient(100deg, #7c5cff , #27bde6);
+background-clip: text;
+color: transparent;
+text-shadow: none;
+}
+.about_item h2{
+    font-size: 26px;
+}
+.about_item p{
+    font-size: 16px;
+}
+.skill{
+    margin-left: 20px;
+    margin-bottom: 5px;
+  
+}
+.lower{
+    display: flex;
+    justify-content: space-around;
+}
+.lower-item{
+      height: 80px;
+    width: 80px;
+    background-color: #111827;
+   border-radius: 15px;
+border: 1px solid #20263a;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.lower-item i{
+    font-size:30px ;
+    margin-top: 5px;
+}
+#html i{
+    color: rgb(236, 64, 1);
+}
+#css i{
+color: aqua;
+}
+#js i{
+color: orange;
+}
+#unity i{
+    color: rgb(131, 131, 131);
+}
+#git i{
+    color: orangered;
+
+}
+.lower-item span{
+    font-size: 14px;
+}
+.project_section{
+      height: 500px;
+      margin-top: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
+    border: 2px solid #20263a;
+    border-radius: 20px;
+  padding: 20px;
+
+}
+
+.projects::-webkit-scrollbar{
+    display: none;
+}
+
+#pro{
+    margin-left:1400px ;
+}
+ .project_section h1{
+    margin-top: 10px;
+    
+  }
+.projects{
+    width: 100%;
+        height:400px ;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 70px;
+    
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+.project-item{
+    height:350px ;
+    width: 400px;
+    flex-shrink: 0;
+     background-color: #111827;
+   border-radius: 15px;
+border: 1px solid #20263a;
+
+}
+.back-top{
+    height: 30px;
+    width: 30px;
+    position: fixed;
+    bottom: 20px;
+    right: 5px;
+}
+.backbtn{
+     height: 30px;
+    width: 30px;
+}
+.project-item:hover{
+   box-shadow: 
+    0px 0px 10px #7c5cff,
+    0px 0px 20px #29ccfa,
+    0px 0px 30px #2930fa;
+}
+.project-image{
+    height: 200px;
+    width: 100%;
+
+}
+#img1{
+    background-image: url('Amazon\ clone.png');
+    background-size: cover;
+    border-start-start-radius: 15px;
+    border-start-end-radius: 15px;
+}
+#img2{
+     background-image: url('Portfolio.png');
+    background-size: cover;
+    border-start-start-radius: 15px;
+    border-start-end-radius: 15px
+}
+#img3{
+    background-image: url('todo app.png');
+    background-size: cover;
+    border-start-start-radius: 15px;
+    border-start-end-radius: 15px
+}
+#img4{
+    background-image: url('SPS.png');
+    background-size: cover;
+    border-start-start-radius: 15px;
+    border-start-end-radius: 15px
+}
+#img5{
+    background-image: url('calculater.png');
+    background-size: cover;
+    border-start-start-radius: 15px;
+    border-start-end-radius: 15px
+}
+#img6{
+    background-image: url('TIC-TAC-TOE.png');
+    background-size: cover;
+    border-start-start-radius: 15px;
+    border-start-end-radius: 15px
+}
+
+
+.project-item h2{
+    margin: 10px;
+    font-weight: 300;
+}
+.project-item p{
+margin: 10px;
+}
+.icon{
+    height: 35px;
+    display: flex;
+ 
+    align-items: center;
+}
+.icon-text{
+    height: 25px;
+    width: 55px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     background-color: #172135;
+   border-radius: 18px;
+border: 1px solid #23293d;
+}
+.contect-section{
+      height: 350px;
+      margin-top: 15px;
+    margin-left: 40px;
+    margin-right: 40px;
+    border: 2px solid #20263a;
+    border-radius: 20px;
+  padding: 20px;
+ display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.in-t{
+    background: linear-gradient(135deg, #7c5cff , #29ccfa);
+background-clip: text;
+color: transparent;
+text-shadow: none;
+font-size: 18px;
+}
+.in-touch{
+    height:250px ;
+    width: 350px;
+}
+.social-touch{
+       display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    margin-top: 40px;
+    height: 80px;
+    width: 220px;
+}
+.in-t-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    width: 70px;
+    font-size: 22px;
+      background: linear-gradient(135deg, #7c5cff , #29ccfa);
+    border: 2px solid rgb(35, 34, 34);
+    border-radius: 50%;
+}
+.in-t-item a{
+    color: white;
+}
+.contect{
+    height: 300px;
+    width: 330px;
+      background-color: #111827;
+   border-radius: 15px;
+border: 1px solid #20263a;
+ 
+
+}
+.form{
+height: 320px;
+    width: 450px;
+    
+  
+}
+.contect-item{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 40px;
+    
+    border: 2px solid rgb(35, 34, 34);
+    border-radius: 50%;
+}
+.items{
+    margin-left: 10px;
+    margin-top:40px ;
+    margin-bottom: 3px;
+      display: flex;
+    align-items: center;
+    height: 40px;
+}
+.items i{
+color: rgb(44, 87, 216);
+}
+.your-name{
+    padding: 10px;
+    height: 50px;
+    width: 200px;
+    color: white;
+    font-size: 18px;
+      margin-top:30px ;
+    margin-left:12px ;
+    background-color: transparent;
+    border: 2px solid #1e2439;
+    border-radius: 15px;
+}
+.message{
+    padding: 15px;
+    height: 120px;
+    width: 400px;
+    color: white;
+    font-size: 18px;
+      margin-top:30px ;
+    margin-left:20px ;
+      background-color: #111827;
+    border: 2px solid #1e2439;
+    border-radius: 15px;
+}
+.send-btn{
+    width: 400px;
+    height: 40px;
+      margin-top:30px ;
+    margin-left:20px ;
+}
+.copyright{
+    font-size: 14px;
+}
+.privacy{
+    margin-left: 900px;
+    margin-right: 100px;
+
+}

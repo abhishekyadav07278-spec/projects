@@ -1,0 +1,170 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgba(13, 13, 13, 0.929);
+    color: aliceblue;
+}
+.titel{
+    height: 80px;
+    
+text-decoration: underline;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.titel span{
+font-weight: 700;
+    font-size: 55px;
+    margin-top: 20px;
+   text-align: center;
+   color: transparent;
+    background:linear-gradient(40deg,rgb(255, 0, 166),rgb(51, 146, 223),yellow);
+     background-clip: text;
+     text-shadow: none;
+}
+
+.game{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.choice{
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 5px 5px 7px white;
+}
+.choice:hover{
+    box-shadow: 0px 0px 20px rgb(130, 200, 17);
+}
+.choice:active{
+    box-shadow: 0px 0px 0px white;
+}
+img{
+    height: 200px;
+    width: 200px;
+      object-fit: cover;
+    border-radius: 50%;
+}
+.scr{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 80px;
+    color: #e2df1f;
+    margin-right: 170px;
+    margin-bottom: 50px;
+}
+#player-score{
+    font-weight: 700;
+    color: #d62eec;
+}
+#comp-score{
+        font-weight: 700;
+    color: #7c3aed;
+}
+.score{
+    margin-top: 10px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    font-size:50px ;
+}
+
+.info{
+    margin-top: 40px;
+    font-size: 23px;
+    height: 30px;
+   text-align: center;
+
+}
+#masg{
+
+background-color: transparent;
+ font-size: 60px;
+ color: rgb(244, 246, 244);
+}
+/* .win-interface{
+      display: none;
+} */
+  .win-screen{
+  
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(27, 28, 28, 0.907);
+ position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    }
+    .container{
+   box-shadow: 0px 0px 10px rgb(53, 36, 54),
+    0px 0px 20px rgb(79, 4, 183),
+     0px 0px 100px rgb(51, 20, 108);
+        height: 380px;
+        width: 100vw;
+        margin-top: 100px;
+         display: flex;
+       flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        justify-content: center;
+        background: linear-gradient(135deg,#0f0b1a,#241043,#3b176d);
+
+    }
+    .container h1{
+       margin-bottom:80px;
+      font-size: 40px;
+      color: rgb(16, 239, 235);
+    }
+    .result-img{
+        display: flex;
+  
+        align-items: center;
+        gap: 150px;
+        justify-content: center;
+    }
+    .box1{
+        height: 200px;
+        width: 200px;
+        border-radius: 50%;
+        background-image: url("rock.jpg") ;
+background-size: cover;
+    }
+    .box2{
+        height: 200px;
+        width: 200px;
+          border-radius: 50%;
+        background-image: url("paper.jpg") ;
+background-size: cover;
+    }
+    #ok{
+      background: linear-gradient(90deg,#7c3aed, #d62eec);
+      height: 40px;
+      border: none;
+      border-radius: 99px;
+      width: 100px;
+    }
+    .hidden{
+        display: none;
+    }
+    .scissore-dis{
+background-image: url("scissors.jpg") ;
+background-size: cover;
+    }
+        .rock-dis{
+background-image: url("rock.jpg") ;
+background-size: cover;
+    }
+        .paper-dis{
+background-image: url("paper.jpg") ;
+background-size: cover;
+    }
+    

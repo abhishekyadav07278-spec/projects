@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <!-- Game start interface -->
+      
+   <div class="start-screen">
+    <div class="screen">
+        <h1>Welcome to Tic-Tac-Toe Game</h1>
+       <div>
+         <label>Player 1-</label>
+        <input type="text" id="player1" placeholder="Enter 1st player name">
+       </div>
+      <div>
+           <label>Player 2-</label>
+        <input type="text" id="player2" placeholder="Enter 2nd player name">
+      </div>
+        <button class="start-game">Start Game</button>
+    </div>
+</div>
+    <!-- Winner interface -->
+    <div class="win hide">
+    <div class="content">
+        <h1 id="winner">Winner!</h1>
+        <button class="start">Play again</button>
+    </div>
+</div>
+
+<!--  Main game interface -->
+<div class="player-info">
+    <h1 class="p1">Player one</h1>
+    <h1 class="p2">player two</h1>
+</div>
+
+    <game>
+    <h1>Tic-Tac-Toe</h1>
+<div class="container">
+    <div class="game">
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+        <button class="btn"></button>
+       
+    </div>
+</div>
+
+<button class="restart" id="reset">Reset</button>
+    </game>
+
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="RPS.css"></link>
+</head>
+<body>
+
+   <div class="titel"> <span>Rock-Paper-Scissors</span></div>
+    <div class="game">
+        <div class="choice" id="rock">
+            <img src="rock.jpg" alt="">
+        </div>
+        <div class="choice" id="paper">
+            <img src="paper.jpg" alt="">
+        </div>
+        <div class="choice" id="scissore">
+            <img src="scissors.jpg" alt="">
+        </div>
+    </div>
+    <h1 class="scr">Score :-</h1>
+    <div class="score">
+        <div>
+            <p id="player-score">0 </p>
+       <p> You</p>
+        </div>
+       <div>
+         <p id="comp-score">0</p>
+        <p>computer</p>
+       </div>
+    </div>
+    <!-- <div class="info">
+        <p id="masg"> See Result..</p>
+    </div> -->
+    <!-- Winner interface -->
+<div class="win-interface hidden">
+        <div class="win-screen">
+          <div class="container">
+   <div class="result-img">
+   <h1>Your <br>choice</h1>
+     <div class="box1"></div>
+    <div class="box2"></div>
+    <h1>Computer <br>choice</h1>
+   </div>
+    <h2 id="masg" >You win!</h2>
+    <button id="ok">OK</button>
+  </div>
+    
+</div>
+    </div>
+    <script src="RPS.js"></script>
+</body>
+</html>

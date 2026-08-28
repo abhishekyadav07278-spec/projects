@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif
+    ;
+}
+body{
+    background-color: rgb(193, 194, 194);
+
+}
+.nav{
+    height: 4rem;
+    width: 100%;
+     background-color: rgb(229, 245, 226);
+display: flex;
+align-items: center;
+font-size: 40px;
+justify-content: space-between;
+}
+.logo{
+    margin-left: 15px;
+
+}
+.logo i{
+    font-size: 40px;
+    color: rgb(53, 231, 43);
+}
+.logo span{
+    font-size: 35px;
+    font-weight: 700;
+    background: rgb(1, 81, 1);
+     background-clip: text;
+     color: transparent;
+}
+.user{
+    margin-right: 25px;
+   color: rgb(28, 134, 22);
+}
+main{
+    height: 650px;
+    width: 100%;
+ background-color: rgb(229, 245, 226);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 5px;
+}
+.menubar{
+    flex-basis: 25%;
+  
+    height: 100%;
+     background-color: rgb(229, 245, 226);
+}
+.list-section{
+       flex-basis: 50%;
+    height: 100%;
+    background-color: rgb(229, 245, 226);
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.status{
+    margin-left:100px ;
+       flex-basis: 25%;
+    height: 100%;
+    background-color: rgb(229, 245, 226);
+}
+.menu-panel1{
+    margin-right: 10px;
+    margin-top: 10px;
+    padding: 10px;
+    height: 30px;
+    width: 100%;
+    font-size: 22px;
+}
+.menu-panel2{
+    margin-right: 10px;
+    margin-top: 5px;
+    padding: 10px;
+    height: 30px;
+    width: 100%;
+    font-size: 18px;
+}
+.tags{
+    margin-right: 20px;
+    margin-top: 5px;
+    padding: 10px 0px 10px 10px ;
+    height: 30px;
+    width: 100%;
+    font-size: 18px;
+}
+.menubar h3{
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 22px;
+}
+.menubar div:hover{
+    border-radius: 10px;
+    background-color: rgb(166, 216, 159);
+    cursor: pointer;
+}
+.list-section h1{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: rgb(2, 89, 2);
+  margin-right: 420px;
+}
+.list{
+    overflow: auto;
+    height: 85%;
+    width: 741px;
+    background-color: rgb(201, 221, 197);
+    border-radius: 20px ;
+    
+}
+.search{
+      background-color: transparent;
+    margin-top: 10px;
+    height: 40px;
+    width: 100%;
+    border-radius: 20px ;
+}
+.search input{
+      background-color: transparent;
+      border: none;
+       font-size: 18px;
+    height: 100%;
+    width: 90%;
+    
+}
+.search i{
+    font-size: 25px;
+     height: 100%;
+    width: 8%;
+   color: rgb(0, 153, 0);
+}
+.list-item{
+    overflow: auto;
+    display: flex;
+  flex-direction:column;
+    align-items: center;
+justify-content: center;
+
+}
+.list-items{
+    height: 38px;
+    width: 95%;
+    font-size: 18px;
+padding: 10px;
+display: flex;
+  flex-direction: row;
+    align-items: center;
+justify-content: center;
+
+}
+.list-items span{
+    width: 500px;
+    margin-left:20px ;
+}
+.delete{
+    height: 40px;
+    width: 30px;
+display: flex;
+   color: rgb(2, 171, 2);
+  align-items: center;
+justify-content: center;
+    margin-left:330px ;
+}
+.delete i{
+    cursor: pointer;
+}
+
+.list-items input{
+    height: 25px;
+    width: 25px;
+     
+}
+.show-progress{
+margin-top: 90px;
+    height: 280px;
+    width: 280px;
+    font-size: 18px;
+    border-radius: 20px;
+    background-color: aliceblue;
+     display: flex;
+      flex-direction: column;
+    align-items: center;
+justify-content: center;
+
+}
+.progress{
+    height: 150px;
+    width: 150px;
+    margin-top: 15px;
+    font-size: 18px;
+       display: flex;
+    align-items: center;
+justify-content: center;
+    border-radius: 50%;
+    border: 20px solid rgb(205, 244, 205);
+ border-top: 20px solid rgb(120, 238, 9);
+ border-right: 20px solid rgb(120, 238, 9);
+ border-bottom: 20px solid rgb(120, 238, 9);
+
+}
+.show-progress p , h3{
+      color: forestgreen;
+}
+.add-task{
+    margin-top: 50px;
+    height: 200px;
+    width:280px ;
+    background-color: aliceblue;
+ border-radius: 20px;
+ display: flex;
+  flex-direction: column;
+    align-items: center;
+justify-content: center;
+
+}
+.add-task button{
+    height: 30px;
+    width: 250px;
+    border-radius: 99px;
+    border: none;
+    background: linear-gradient(135deg, forestgreen,rgb(10, 218, 207));
+}
+.add-task h3{
+    color: forestgreen;
+    margin-bottom: 15px;
+}
+.add-task input{
+    margin: 10px;
+    padding: 10px;
+    height: 40px;
+    width: 240px;
+    font-size: 18px;
+    border-radius: 99px;
+    border: 2px solid rgb(87, 233, 24);
+    background-color: transparent;
+}
